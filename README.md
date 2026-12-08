@@ -31,12 +31,13 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🏥 CareConnect</h4>
-      <p><i>Hospital Appointment Booking & Scheduling System</i></p>
+      <h4>student-overview--by-AI</h4>
+      <p><i>Ai Student Profiling & Automated Communication Portal</i></p>
       <ul>
-        <li>Full-stack platform built with Python, Django REST Framework, SQLite & JavaScript</li>
-        <li>3+ REST API endpoints supporting 50+ patients & 10+ healthcare providers</li>
-        <li>Custom scheduling engine cut manual booking conflicts by <b>90%</b></li>
+        <li>Built an AI-driven student profiling portal that classifies performance coding attributes across 7 ML models.</li>
+        <li>Integrated Explainable AI to give clear, human-readable insights on each student's strengths and weak areas.</li>
+        <li>Automated parent communication by sending performance reports through email and WhatsApp with zero manual follows</li>
+        <li>Designed a Chart.js admin dashboard comparing model accuracy, precision, and speed through line, bar, radar, and pie charts.</li>
       </ul>
       <a href="https://appointmentbookingsys.netlify.app">🔗 Live Demo</a>
     </td>
