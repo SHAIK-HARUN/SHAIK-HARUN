@@ -39,7 +39,7 @@
         <li>Automated parent communication by sending performance reports through email and WhatsApp with zero manual follows</li>
         <li>Designed a Chart.js admin dashboard comparing model accuracy, precision, and speed through line, bar, radar, and pie charts.</li>
       </ul>
-      <a href="[https://appointmentbookingsys.netlify.app](https://studentsresultportal.netlify.app/)">🔗 Live Demo</a>
+      <a href="https://studentsresultportal.netlify.app">🔗 Live Demo</a>
     </td>
     <td width="50%" valign="top">
       <h4>🐍 PyPractice</h4>
